@@ -1,0 +1,6 @@
+Compile Once Run Everywhere (CO-RE) CO-RE is the collective name of a set of relocations for eBPF programs.
+These allow compiled programs to be more portable by encoding symbolic references for memory accesses to members of structure types, named enumerator constant values and named kernel configuration options.
+All of these relocations are resolved either by the verifier or libbpf when loading the program.
+This dynamic resolution ensures that eBPF programs can adapt to different kernel versions and architectures without the need for recompilation.
+
+The project aims to boost the parallel execution of shell scripts, reducing their runtime and enhancing efficiency.

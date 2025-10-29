@@ -1,0 +1,41 @@
+Thesaurus
+---------
+
+> What is the word for when a digital item is made to resemble the real thing it represents?
+
+Word that combines X with Y
+
+To support research in our field, a set of benchmarks for characterizing these and other systems must ___ the following criteria...
+
+Grammar & Clarity
+-----------------
+
+Program analysis can be used to extract different specifications in the form of CARUCA is different from these techniques as it makes no assumption about the language a command is written in.
+In addition, specifications mined by CARUCA are high-level and portray specific properties of target commands.
+
+To efficiently uncover interesting properties of the command, exploration must somehow prune meaningless invocations and focus on potentially interesting invocation configurations.
+
+
+Transitions
+-----------
+
+Thanks to these characteristics, commands succinctly handle common tasks required by programs and programmers.
+The abstraction comes at a cost.
+The opaque, polyglot nature of these commands makes most forms of static analysis infeasible.
+
+
+Conciseness
+-----------
+
+The synthetic-left-pad library is a modified version of the well known left-pad library.
+The library performs functionality as expected, except for the additional vulnerability that only in a specific environment, the library accesses the file system, reading a file specified by the input and logs it to the console.
+Furthermore, the library includes checks for known JS vulnerabilities, such as path traversal, and follows best practices by using try catch blocks and throwing errors when it deems the input to be unsafe.
+However, these safety measures are really just diversions from the file system access itself—clearly, a left-pad function should not have access to a file system. 
+
+Performance and correctness: The developer test suite of pensi-scheduler consists only of one test.
+The regenerated version of pensi-scheduler passes it.
+Upon manual inspection, the regenerated version of the code correctly reproduces the scheduler behavior of the original library.
+However, the regenerated version does not support the addition of new tasks that specify a time with a string, whereas the original version does.
+This is due to the fact that the generated test suite does not include this functionality.  
+
+In order to further showcase the value of our transcryption technique, we employed an prompting technique for generating malicious source code which overcomes LLM detection.

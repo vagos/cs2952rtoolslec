@@ -1,0 +1,7 @@
+"Faster computing results without fear of errors"
+
+"Researchers think they can catch bugs before programs run"
+
+"Fractal: Fault-Tolerant Shell-Script Distribution"
+
+"Executing Shell Scripts in the Wrong Order, Correctly"

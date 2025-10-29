@@ -1,0 +1,23 @@
+\documentclass[sigplan, review, anonymous, 10pt]{acmart}
+
+\usepackage{xspace}
+\newcommand{\sys}{SaSh\xspace}
+\bibliographystyle{ACM-Reference-Format}
+
+\begin{document}
+
+\sys's communication with an LLM is facilitated by the DSPy library~\cite{khattab2023dspy}, which is responsible for formatting prompts, and interacting with most model API endpoints.
+Because of the quite flimsy nature of the LLM's output, \sys also employs a set of additional guardrails to to ensure that output follows an expected structure before it is processed by any of the subsequent modules.
+This is a great system~\cite{smoosh:popl:2020}, and this one too~\cite{smoosh}.
+
+\begin{figure}
+  \includegraphics[width=\linewidth]{figs/overview.pdf}
+  \caption{System architecture of \sys.}
+  \label{fig:system_architecture}
+\end{figure}
+
+{\small
+\bibliography{bib.bib}
+}
+
+\end{document}
